@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Whisper - Iniciar
+Comment=Iniciar el servicio de transcripcion Whisper
+Exec=bash -c "systemctl --user start whisper-ui && notify-send 'Whisper' 'Servicio iniciado en http://localhost:7860' --icon=audio-x-generic"
+Icon=media-playback-start
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;

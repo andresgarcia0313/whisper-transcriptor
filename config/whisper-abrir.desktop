@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Whisper - Abrir interfaz
+Comment=Abrir la interfaz web de Whisper en el navegador
+Exec=xdg-open http://localhost:7860
+Icon=audio-x-generic
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;

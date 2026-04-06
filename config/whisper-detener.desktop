@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Whisper - Detener
+Comment=Detener el servicio de transcripcion Whisper
+Exec=bash -c "systemctl --user stop whisper-ui && notify-send 'Whisper' 'Servicio detenido' --icon=media-playback-stop"
+Icon=media-playback-stop
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;

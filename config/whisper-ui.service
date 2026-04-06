@@ -1,0 +1,13 @@
+[Unit]
+Description=Whisper Transcriptor UI
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/opt/python-envs/py/bin/python3 /home/andres/Aplicaciones/whisper-ui.py
+Restart=on-failure
+RestartSec=5
+Environment=TOKENIZERS_PARALLELISM=false
+
+[Install]
+WantedBy=default.target
